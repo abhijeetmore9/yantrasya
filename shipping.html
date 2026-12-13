@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shipping, Handling &amp; Replacement Policy — Yantrasya</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      padding-bottom: 4rem;
+      top: 0 !important; /* Prevents Google Translate top bar from shifting layout */
+    }
+
+    /* Hide default Google Translate top banner frame */
+    .goog-te-banner-frame.skiptranslate,
+    iframe.skiptranslate {
+      display: none !important;
+    }
+
+    /* Top Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.75rem 1.25rem;
+    }
+
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 1.25rem;
+    }
+
+    .nav-brand img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .back-store-btn {
+      text-decoration: none;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 0.55rem 1.1rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s ease;
+    }
+
+    .back-store-btn:hover {
+      background: #1e293b;
+    }
+
+    /* Page Hero Header */
+    .policy-hero {
+      background: linear-gradient(163deg, #40C9FF 10%, #3D3BBB 40%, #512888 59%, #E81CFF 115%);
+      color: #ffffff;
+      text-align: center;
+      padding: 2.75rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .policy-hero h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.01em;
+    }
+
+    .policy-hero p {
+      font-size: 1rem;
+      color: #f1f5f9;
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+
+    /* Main Policy Container */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Language Selector & Disclaimer Bar */
+    .translate-bar {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .translate-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .translate-label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .language-select {
+      padding: 0.5rem 0.85rem;
+      border: 1px solid #94a3b8;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0f172a;
+      background-color: #f8fafc;
+      cursor: pointer;
+      min-width: 200px;
+    }
+
+    .language-select:focus {
+      outline: 2px solid #2563eb;
+      border-color: #2563eb;
+    }
+
+    .translation-disclaimer {
+      background: #fefce8;
+      border: 1px solid #fef08a;
+      color: #854d0e;
+      font-size: 0.84rem;
+      line-height: 1.45;
+      padding: 0.65rem 0.9rem;
+      border-radius: 8px;
+    }
+
+    /* Policy Document Card */
+    .policy-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .policy-intro {
+      font-size: 1rem;
+      color: #334155;
+      line-height: 1.65;
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .policy-section {
+      margin-bottom: 1.75rem;
+    }
+
+    .policy-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.65rem;
+    }
+
+    .policy-section p {
+      font-size: 0.96rem;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .policy-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .policy-list li {
+      position: relative;
+      padding-left: 1.25rem;
+      font-size: 0.96rem;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .policy-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #2563eb;
+      font-weight: 800;
+      font-size: 1.1rem;
+      line-height: 1.45;
+    }
+
+    .policy-list strong {
+      color: #0f172a;
+    }
+
+    .contact-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .wa-inline-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.6rem;
+      background: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .wa-inline-link:hover {
+      background: #1eb956;
+    }
+
+    /* Hidden container for Google Translate engine */
+    #google_translate_element {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .policy-hero h1 { font-size: 1.55rem; }
+      .policy-card { padding: 1.35rem; }
+      .translate-controls { flex-direction: column; align-items: stretch; }
+      .language-select { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="img/yantrasya_logo.png" alt="Yantrasya Logo" />
+        <span>YANTRASYA</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="back-store-btn">&larr; Back to Store</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="policy-hero">
+    <h1>Yantrasya — Shipping, Handling &amp; Replacement Policy</h1>
+    <p>Straightforward, transparent, and hassle-free delivery &amp; support guidelines.</p>
+  </section>
+
+  <main class="container">
+    <!-- Language Dropdown & Disclaimer Box -->
+    <div class="translate-bar notranslate">
+      <div class="translate-controls">
+        <label for="languageDropdown" class="translate-label">
+          <span>🌐 Read this policy in another language:</span>
+        </label>
+        <select id="languageDropdown" class="language-select" onchange="changeLanguage(this.value)">
+          <option value="en" selected>English (Original)</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="gu">ગુજરાતી (Gujarati)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ml">മലയാളം (Malayalam)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+        </select>
+      </div>
+      <div class="translation-disclaimer">
+        <strong>Disclaimer:</strong> The <strong>English</strong> version of these Terms &amp; Conditions is final and legally binding. Translations are generated automatically for your convenience; Yantrasya is not responsible for any misinterpretation or miscommunication resulting from the auto-translated text.
+      </div>
+    </div>
+
+    <!-- Hidden Google Translate Widget Mount -->
+    <div id="google_translate_element"></div>
+
+    <!-- Terms & Conditions Content -->
+    <article class="policy-card">
+      <p class="policy-intro">
+        At Yantrasya, we believe in keeping things straightforward, transparent, and hassle-free—from how we test our gadgets to how they reach your doorstep. Here is everything you need to know about our shipping, delivery, and replacement process.
+      </p>
+
+      <section class="policy-section">
+        <h2>1. Where We Ship</h2>
+        <p>We deliver across all serviceable pin codes in India through trusted third-party courier partners.</p>
+      </section>
+
+      <section class="policy-section">
+        <h2>2. Payment &amp; Delivery Terms</h2>
+        <ul class="policy-list">
+          <li><strong>Prepaid Orders Only:</strong> All orders must be paid in full at the time of confirmation. Cash on Delivery (COD) is not available.</li>
+          <li><strong>No Open-Box Delivery:</strong> Open-box delivery is not supported. To ensure quick and fair resolution in case of any transit issues, please record a clear, uncut unboxing video starting from the sealed package showing the shipping label.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>3. Shipping, Packaging &amp; Handling Charges</h2>
+        <ul class="policy-list">
+          <li><strong>Packaging &amp; Handling Fee:</strong> A flat ₹25 fee applies to all orders to cover secure packaging and handling.</li>
+          <li><strong>Shipping Within Maharashtra:</strong> Charged at ₹80 per kg (billed at actual parcel weight).</li>
+          <li><strong>Shipping Outside Maharashtra:</strong> Calculated based on actual parcel weight and destination pin code.</li>
+          <li><strong>Upfront Confirmation:</strong> Exact shipping charges will always be shared and confirmed with you on WhatsApp before your order is dispatched.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>4. Dispatch &amp; Delivery Timelines</h2>
+        <ul class="policy-list">
+          <li><strong>Order Processing:</strong> Orders are packed and dispatched within 1–2 business days of payment confirmation.</li>
+          <li><strong>Estimated Delivery:</strong> Standard transit takes 2–4 business days within Maharashtra and 4–7 business days across the rest of India, depending on courier connectivity.</li>
+          <li><strong>Unforeseen Delays:</strong> While we track every shipment closely, delays caused by weather, regional holidays, or courier network disruptions are beyond our direct control.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>5. Quality Checks, Returns &amp; Replacements</h2>
+        <ul class="policy-list">
+          <li><strong>No Returns:</strong> Once an order is confirmed and dispatched, we do not accept returns or issue refunds.</li>
+          <li><strong>Tested Before Dispatch:</strong> Every non-branded or generic gadget is thoroughly tested by our team before shipping. Branded products covered under a manufacturer's warranty are dispatched in their original sealed packaging.</li>
+          <li><strong>Reporting an Issue:</strong> Any transit damage or functional defect in non-branded items must be reported within 24–48 hours of delivery, along with the uncut unboxing video. Claims raised after this window or without a continuous unboxing video will not be eligible for replacement.</li>
+          <li><strong>Replacement Policy:</strong> For approved claims, we provide a replacement only (subject to stock availability). One-way shipping charges for sending the replacement will be borne by the customer.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>6. Warranty &amp; Support for Branded Products</h2>
+        <ul class="policy-list">
+          <li><strong>Local Pune Customers:</strong> If you are in or around Pune, feel free to visit our store in person—we will personally assist you with warranty claims or technical issues for branded products.</li>
+          <li><strong>Outstation Customers:</strong> Customers outside Pune are requested to connect directly with the respective brand's authorized service centre or customer care for warranty support and repairs.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>7. Store &amp; Contact Details</h2>
+        <div class="contact-box">
+          <ul class="policy-list">
+            <li><strong>Store Location:</strong> Yantrasya, Sarang Society, Nanded City, Sinhgad Road, Pune, Maharashtra</li>
+            <li><strong>Order Inquiries &amp; Support (WhatsApp):</strong> +91 90759 26872</li>
+          </ul>
+          <a href="https://wa.me/919075926872" target="_blank" rel="noopener noreferrer" class="wa-inline-link">
+            Chat with Support on WhatsApp
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- Google Translate Integration -->
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: "en",
+          includedLanguages: "en,hi,mr,gu,ta,te,kn,ml,bn,pa",
+          autoDisplay: false
+        },
+        "google_translate_element"
+      );
+    }
+
+    function changeLanguage(langCode) {
+      if (langCode === "en") {
+        // Clear Google Translate cookies and reload original English text
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + window.location.hostname + ";";
+        window.location.reload();
+        return;
+      }
+
+      const combo = document.querySelector(".goog-te-combo");
+      if (combo) {
+        combo.value = langCode;
+        combo.dispatchEvent(new Event("change"));
+      }
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

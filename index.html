@@ -1029,6 +1029,8 @@ Hi! Could you please share more details and additional photos/images of this pro
 
       return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(inquiryMessage)}`;
     }
+        
+    /* Day special function starts */
     function renderDaySpecial() {
       const strip = document.getElementById("daySpecialStrip");
       const special = products.find(
@@ -1041,29 +1043,38 @@ Hi! Could you please share more details and additional photos/images of this pro
         return;
       }
 
-      const priceHtml = special.price > 0
-        ? `<div class="day-special-price">₹${special.price.toLocaleString("en-IN")}</div>`
+      const titleText = (special.title || "").trim();
+      const descText = (special.description || "").trim();
+      const imageSrc = (special.image || "").trim();
+      const priceVal = Number(special.price) || 0;
+
+      const imageHtml = imageSrc
+        ? `<img class="day-special-img" src="${imageSrc}" alt="${titleText}" onclick="openProductModal('${special.id}')" />`
         : "";
 
-      const imageHtml = special.image
-        ? `<img class="day-special-img" src="${special.image}" alt="${special.title}" onclick="openProductModal('${special.id}')" />`
+      const titleHtml = titleText
+        ? `<h2 class="day-special-title" onclick="openProductModal('${special.id}')">${titleText}</h2>`
         : "";
 
-      const descHtml = special.description
-        ? `<p class="day-special-desc">${special.description}</p>`
+      const descHtml = descText
+        ? `<p class="day-special-desc">${descText}</p>`
+        : "";
+
+      const priceHtml = priceVal > 0
+        ? `<div class="day-special-price">₹${priceVal.toLocaleString("en-IN")}</div>`
         : "";
 
       strip.innerHTML = `
         <div class="day-special-inner">
-          <span class="day-special-badge">Today's Special</span>
           ${imageHtml}
-          <h2 class="day-special-title" onclick="openProductModal('${special.id}')">${special.title}</h2>
+          ${titleHtml}
           ${descHtml}
           ${priceHtml}
         </div>
       `;
       strip.classList.remove("hidden");
     }
+/* Day special function Ends */
 
     function renderCategories() {
       const grid = document.getElementById("categoryGrid");

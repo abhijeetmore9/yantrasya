@@ -1053,7 +1053,7 @@ Hi! Could you please share more details and additional photos/images of this pro
         ? `<p class="day-special-desc">${special.description}</p>`
         : "";
 
-      strip.innerHTML = /*`
+      strip.innerHTML = `
         <div class="day-special-inner">
           <span class="day-special-badge">Today's Special</span>
           ${imageHtml}
@@ -1061,7 +1061,7 @@ Hi! Could you please share more details and additional photos/images of this pro
           ${descHtml}
           ${priceHtml}
         </div>
-      `;*/
+      `;
       strip.classList.remove("hidden");
     }
 

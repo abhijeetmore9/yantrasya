@@ -148,7 +148,7 @@
       margin: 0 auto;
     }
     /* Day's Special Strip (Transparent, Centered, Auto-hidden when empty) */
-    .day-special-strip {
+   /* .day-special-strip {
       background: transparent;
       max-width: 1200px;
       margin: -0.75rem auto 2.5rem;
@@ -162,7 +162,25 @@
       align-items: center;
       justify-content: center;
       gap: 0.9rem;
+    }*/
+        /* Day's Special Strip (Full-width container, transparent, centered content) */
+    .day-special-strip {
+      width: 100%;
+      background: transparent;
+      margin: -0.75rem 0 2.5rem;
+      padding: 0 1.25rem;
+      text-align: center;
     }
+
+    .day-special-inner {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+
 
     .day-special-badge {
       display: inline-block;

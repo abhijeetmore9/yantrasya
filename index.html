@@ -147,28 +147,12 @@
       max-width: 600px;
       margin: 0 auto;
     }
-    /* Day's Special Strip (Transparent, Centered, Auto-hidden when empty) */
-   /* .day-special-strip {
-      background: transparent;
-      max-width: 1200px;
-      margin: -0.75rem auto 2.5rem;
-      padding: 0 1.25rem;
-      text-align: center;
-    }
-
-    .day-special-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.9rem;
-    }*/
-        /* Day's Special Strip (Full-width container, transparent, centered content) */
+        /* Day's Special Strip (Matches Hero full-width, transparent, centered content) */
     .day-special-strip {
       width: 100%;
       background: transparent;
-      margin: -0.75rem 0 2.5rem;
-      padding: 0 1.25rem;
+      margin: -2.25rem 0 2.25rem;
+      padding: 2rem 0;
       text-align: center;
     }
 
@@ -181,53 +165,24 @@
       gap: 0.9rem;
     }
 
-
-    /* .day-special-badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #2563eb;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      padding: 0.25rem 0.75rem;
-      border-radius: 9999px;
-    } */
-
-    /*.day-special-img {
-      max-width: 340px;
+    .day-special-img {
       width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      border-radius: 14px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-      cursor: pointer;
-      transition: transform 0.2s ease;
-    }*/
-        .day-special-img {
-      width: 100%;
-      max-width: 875px;
+      max-width: 100%;
       height: auto;
-      aspect-ratio: 875 / 200;
+      max-height: 200px;
       object-fit: cover;
       display: block;
       margin: 0 auto;
-      border-radius: 14px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+      border-radius: 0;
+      box-shadow: none;
       cursor: pointer;
-      transition: transform 0.2s ease;
-    }
-
-
-    .day-special-img:hover {
-      transform: scale(1.02);
     }
 
     .day-special-title {
       font-size: 1.45rem;
       font-weight: 800;
       color: #0f172a;
+      padding: 0 1.25rem;
       cursor: pointer;
     }
 
@@ -235,6 +190,7 @@
       font-size: 0.96rem;
       color: #475569;
       max-width: 640px;
+      padding: 0 1.25rem;
       line-height: 1.5;
     }
 
@@ -242,7 +198,9 @@
       font-size: 1.25rem;
       font-weight: 700;
       color: #0f172a;
+      padding: 0 1.25rem;
     }
+
 
     .container {
       max-width: 1200px;

@@ -1,0 +1,10 @@
+.git
+.git/**
+src
+src/**
+functions
+functions/**
+netlify
+netlify/**
+wrangler.jsonc
+.assetsignore
